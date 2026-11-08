@@ -1,3 +1,9 @@
-TD1/ex1/main-perso.cpp
+*.exe
+.vscode/
+Perrone/
+TD3/ex3/queu&stack_old.cpp
+TD3/ex2/unordered_map_old.cpp
+TD3/ex1/map_old.cpp
+TD1/ex1/main_old.cpp
 TD1/TD1.png
 TD2/TD2.png
